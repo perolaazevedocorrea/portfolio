@@ -1,0 +1,115 @@
+body {
+  margin: 0 auto;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  color: #38bdf8;
+}
+
+nav a {
+  margin: auto;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.profile-pic {
+  width: 160px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #38bdf8, #22c55e);
+  color: black;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+.projects {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 200px;
+  border-radius: 15px;
+  width: 2px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+.projects {
+  display: flex;
+  justify-content: center; /* centraliza horizontal */
+  gap: 20px;
+  flex-wrap: wrap; /* quebra linha se precisar */
+  width: 100%;
+  padding-left: 10px;
+}
+
+.card {
+  width: 250px;
+  text-align: left;
+  padding-left: 100px;
+}
+body {
+  margin: 0 auto;
+}
+.card img{
+  display: block;
+  margin-right: 30px;
+}
+.card{
+  display: block;
+  align-items: center;
+  gap: 0;
+  padding-left: 100px;
+}
+.card img{
+  width:400px;
+}
+
